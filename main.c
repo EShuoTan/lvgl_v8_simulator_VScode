@@ -16,6 +16,7 @@
 #include "lvgl/examples/lv_examples.h"
 #include "lvgl/demos/lv_demos.h"
 #include "lv_drivers/sdl/sdl.h"
+#include "ui/my_GUI.h"
 
 /*********************
  *      DEFINES
@@ -90,6 +91,7 @@ int main(int argc, char **argv)
 //  lv_example_tabview_1();
 //  lv_example_flex_3();
 //  lv_example_label_1();
+  my_gui_run();
 
     lv_demo_widgets();
 
